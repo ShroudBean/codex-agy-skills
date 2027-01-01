@@ -1,0 +1,4 @@
+interface:
+  display_name: "Naamoq Creative Engineering"
+  short_description: "Design and test expressive web motion and calm product UIs"
+  default_prompt: "Use $naamoq-creative-engineering to refine the composition and motion of this interface and verify the result on desktop and mobile."
