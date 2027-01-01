@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Make software, app, website or SaaS promo videos (软件宣传片/产品演示) with motion graphics or AI video in a ChatCut project. Physical-product ads use ugc-ad-guide."
+  }
+}

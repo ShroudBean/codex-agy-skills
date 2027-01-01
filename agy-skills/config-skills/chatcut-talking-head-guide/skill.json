@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Edit and visually package speech-led videos and interviews in a ChatCut project: choose the strongest moments and make short highlight clips (访谈高光/切片), remove fillers and repeated takes, tighten pacing, or add visual packaging, Motion Graphics, B-roll, music and captions (口播包装/口播加MG动画). Covers talking-head, multi-speaker interviews, video podcasts, lectures and tutorials (剪口播/访谈剪辑/去口癖/剪气口/删停顿). Not for footage without speech."
+  }
+}

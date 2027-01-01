@@ -1,0 +1,24 @@
+import type { z } from "./f1c0b9a9a4be52a509cb83f2";
+import type { audioCompressorSchema, audioControlFields, audioDynamicsSchema, audioEqualizerBandSchema, audioEqualizerControlSchema, audioEqualizerSchema, audioLimiterSchema, audioNoiseGateSchema, audioPassFilterSchema } from "./42acb99611cf8d8679600746";
+export type AudioPassFilter = z.infer<typeof audioPassFilterSchema>;
+export type AudioEqualizerBand = z.infer<typeof audioEqualizerBandSchema>;
+export type AudioEqualizerControl = z.infer<typeof audioEqualizerControlSchema>;
+export type AudioEqualizer = z.infer<typeof audioEqualizerSchema>;
+export type AudioCompressor = z.infer<typeof audioCompressorSchema>;
+export type AudioNoiseGate = z.infer<typeof audioNoiseGateSchema>;
+export type AudioLimiter = z.infer<typeof audioLimiterSchema>;
+export type AudioDynamics = z.infer<typeof audioDynamicsSchema>;
+export type AudioControls = z.infer<z.ZodObject<typeof audioControlFields>>;
+export type ItemAudioControls = AudioControls;
+export declare const AUDIO_CONTROL_NAMES: readonly ["pan", "equalizer", "dynamics"];
+export declare const ITEM_AUDIO_CONTROL_NAMES: readonly ["pan", "equalizer", "dynamics"];
+export type AudioControlName = (typeof ITEM_AUDIO_CONTROL_NAMES)[number];
+export declare const DIALOGUE_LEVEL_COMPRESSOR_PRESET: {
+    readonly enabled: true;
+    readonly threshold: -20;
+    readonly ratio: 3;
+    readonly knee: 18;
+    readonly attack: 15;
+    readonly release: 180;
+    readonly makeup: 2;
+};

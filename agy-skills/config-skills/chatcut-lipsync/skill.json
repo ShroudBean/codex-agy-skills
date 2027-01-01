@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Mouth synchronization (口型同步/对口型). Existing video and final speech audio only when lip changes are wanted. Speech uses audio; translated dubbing uses video-translation."
+  }
+}

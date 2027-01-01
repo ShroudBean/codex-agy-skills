@@ -1,0 +1,216 @@
+import { z } from "./f1c0b9a9a4be52a509cb83f2";
+export declare const audioPassFilterSchema: z.ZodObject<{
+    frequency: z.ZodNumber;
+    q: z.ZodNumber;
+}, z.core.$strict>;
+export declare const audioEqualizerBandSchema: z.ZodObject<{
+    enabled: z.ZodBoolean;
+    frequency: z.ZodNumber;
+    gain: z.ZodNumber;
+    q: z.ZodNumber;
+}, z.core.$strict>;
+export declare const audioEqualizerControlSchema: z.ZodObject<{
+    enabled: z.ZodBoolean;
+    high: z.ZodObject<{
+        enabled: z.ZodBoolean;
+        frequency: z.ZodNumber;
+        gain: z.ZodNumber;
+        q: z.ZodNumber;
+    }, z.core.$strict>;
+    highMid: z.ZodObject<{
+        enabled: z.ZodBoolean;
+        frequency: z.ZodNumber;
+        gain: z.ZodNumber;
+        q: z.ZodNumber;
+    }, z.core.$strict>;
+    low: z.ZodObject<{
+        enabled: z.ZodBoolean;
+        frequency: z.ZodNumber;
+        gain: z.ZodNumber;
+        q: z.ZodNumber;
+    }, z.core.$strict>;
+    lowMid: z.ZodObject<{
+        enabled: z.ZodBoolean;
+        frequency: z.ZodNumber;
+        gain: z.ZodNumber;
+        q: z.ZodNumber;
+    }, z.core.$strict>;
+}, z.core.$strict>;
+export declare const audioEqualizerSchema: z.ZodObject<{
+    highPass: z.ZodOptional<z.ZodObject<{
+        frequency: z.ZodNumber;
+        q: z.ZodNumber;
+    }, z.core.$strict>>;
+    bands: z.ZodOptional<z.ZodObject<{
+        enabled: z.ZodBoolean;
+        high: z.ZodObject<{
+            enabled: z.ZodBoolean;
+            frequency: z.ZodNumber;
+            gain: z.ZodNumber;
+            q: z.ZodNumber;
+        }, z.core.$strict>;
+        highMid: z.ZodObject<{
+            enabled: z.ZodBoolean;
+            frequency: z.ZodNumber;
+            gain: z.ZodNumber;
+            q: z.ZodNumber;
+        }, z.core.$strict>;
+        low: z.ZodObject<{
+            enabled: z.ZodBoolean;
+            frequency: z.ZodNumber;
+            gain: z.ZodNumber;
+            q: z.ZodNumber;
+        }, z.core.$strict>;
+        lowMid: z.ZodObject<{
+            enabled: z.ZodBoolean;
+            frequency: z.ZodNumber;
+            gain: z.ZodNumber;
+            q: z.ZodNumber;
+        }, z.core.$strict>;
+    }, z.core.$strict>>;
+    lowPass: z.ZodOptional<z.ZodObject<{
+        frequency: z.ZodNumber;
+        q: z.ZodNumber;
+    }, z.core.$strict>>;
+}, z.core.$strict>;
+export declare const audioCompressorSchema: z.ZodObject<{
+    enabled: z.ZodBoolean;
+    threshold: z.ZodDefault<z.ZodNumber>;
+    ratio: z.ZodDefault<z.ZodNumber>;
+    knee: z.ZodDefault<z.ZodNumber>;
+    attack: z.ZodDefault<z.ZodNumber>;
+    release: z.ZodDefault<z.ZodNumber>;
+    makeup: z.ZodDefault<z.ZodNumber>;
+}, z.core.$strict>;
+export declare const audioNoiseGateSchema: z.ZodObject<{
+    enabled: z.ZodBoolean;
+    thresholdDb: z.ZodDefault<z.ZodNumber>;
+    maxReductionDb: z.ZodDefault<z.ZodNumber>;
+    ratio: z.ZodDefault<z.ZodNumber>;
+    attackMs: z.ZodDefault<z.ZodNumber>;
+    releaseMs: z.ZodDefault<z.ZodNumber>;
+    knee: z.ZodDefault<z.ZodNumber>;
+}, z.core.$strict>;
+export declare const audioLimiterSchema: z.ZodObject<{
+    enabled: z.ZodBoolean;
+    inputGainDb: z.ZodDefault<z.ZodNumber>;
+    ceilingDb: z.ZodDefault<z.ZodNumber>;
+    releaseMs: z.ZodDefault<z.ZodNumber>;
+}, z.core.$strict>;
+export declare const audioDynamicsSchema: z.ZodObject<{
+    noiseGate: z.ZodOptional<z.ZodObject<{
+        enabled: z.ZodBoolean;
+        thresholdDb: z.ZodDefault<z.ZodNumber>;
+        maxReductionDb: z.ZodDefault<z.ZodNumber>;
+        ratio: z.ZodDefault<z.ZodNumber>;
+        attackMs: z.ZodDefault<z.ZodNumber>;
+        releaseMs: z.ZodDefault<z.ZodNumber>;
+        knee: z.ZodDefault<z.ZodNumber>;
+    }, z.core.$strict>>;
+    compressor: z.ZodOptional<z.ZodObject<{
+        enabled: z.ZodBoolean;
+        threshold: z.ZodDefault<z.ZodNumber>;
+        ratio: z.ZodDefault<z.ZodNumber>;
+        knee: z.ZodDefault<z.ZodNumber>;
+        attack: z.ZodDefault<z.ZodNumber>;
+        release: z.ZodDefault<z.ZodNumber>;
+        makeup: z.ZodDefault<z.ZodNumber>;
+    }, z.core.$strict>>;
+    limiter: z.ZodOptional<z.ZodObject<{
+        enabled: z.ZodBoolean;
+        inputGainDb: z.ZodDefault<z.ZodNumber>;
+        ceilingDb: z.ZodDefault<z.ZodNumber>;
+        releaseMs: z.ZodDefault<z.ZodNumber>;
+    }, z.core.$strict>>;
+}, z.core.$strict>;
+export declare const audioControlFields: {
+    pan: z.ZodOptional<z.ZodNumber>;
+    equalizer: z.ZodOptional<z.ZodObject<{
+        highPass: z.ZodOptional<z.ZodObject<{
+            frequency: z.ZodNumber;
+            q: z.ZodNumber;
+        }, z.core.$strict>>;
+        bands: z.ZodOptional<z.ZodObject<{
+            enabled: z.ZodBoolean;
+            high: z.ZodObject<{
+                enabled: z.ZodBoolean;
+                frequency: z.ZodNumber;
+                gain: z.ZodNumber;
+                q: z.ZodNumber;
+            }, z.core.$strict>;
+            highMid: z.ZodObject<{
+                enabled: z.ZodBoolean;
+                frequency: z.ZodNumber;
+                gain: z.ZodNumber;
+                q: z.ZodNumber;
+            }, z.core.$strict>;
+            low: z.ZodObject<{
+                enabled: z.ZodBoolean;
+                frequency: z.ZodNumber;
+                gain: z.ZodNumber;
+                q: z.ZodNumber;
+            }, z.core.$strict>;
+            lowMid: z.ZodObject<{
+                enabled: z.ZodBoolean;
+                frequency: z.ZodNumber;
+                gain: z.ZodNumber;
+                q: z.ZodNumber;
+            }, z.core.$strict>;
+        }, z.core.$strict>>;
+        lowPass: z.ZodOptional<z.ZodObject<{
+            frequency: z.ZodNumber;
+            q: z.ZodNumber;
+        }, z.core.$strict>>;
+    }, z.core.$strict>>;
+    dynamics: z.ZodOptional<z.ZodObject<{
+        noiseGate: z.ZodOptional<z.ZodObject<{
+            enabled: z.ZodBoolean;
+            thresholdDb: z.ZodDefault<z.ZodNumber>;
+            maxReductionDb: z.ZodDefault<z.ZodNumber>;
+            ratio: z.ZodDefault<z.ZodNumber>;
+            attackMs: z.ZodDefault<z.ZodNumber>;
+            releaseMs: z.ZodDefault<z.ZodNumber>;
+            knee: z.ZodDefault<z.ZodNumber>;
+        }, z.core.$strict>>;
+        compressor: z.ZodOptional<z.ZodObject<{
+            enabled: z.ZodBoolean;
+            threshold: z.ZodDefault<z.ZodNumber>;
+            ratio: z.ZodDefault<z.ZodNumber>;
+            knee: z.ZodDefault<z.ZodNumber>;
+            attack: z.ZodDefault<z.ZodNumber>;
+            release: z.ZodDefault<z.ZodNumber>;
+            makeup: z.ZodDefault<z.ZodNumber>;
+        }, z.core.$strict>>;
+        limiter: z.ZodOptional<z.ZodObject<{
+            enabled: z.ZodBoolean;
+            inputGainDb: z.ZodDefault<z.ZodNumber>;
+            ceilingDb: z.ZodDefault<z.ZodNumber>;
+            releaseMs: z.ZodDefault<z.ZodNumber>;
+        }, z.core.$strict>>;
+    }, z.core.$strict>>;
+};
+export declare const builtinAudioEffectSchemas: {
+    reverb: z.ZodObject<{
+        decay: z.ZodDefault<z.ZodNumber>;
+        preDelay: z.ZodDefault<z.ZodNumber>;
+        damping: z.ZodDefault<z.ZodNumber>;
+        mix: z.ZodDefault<z.ZodNumber>;
+    }, z.core.$strict>;
+    "de-esser": z.ZodObject<{
+        intensity: z.ZodDefault<z.ZodNumber>;
+        maxReductionDb: z.ZodDefault<z.ZodNumber>;
+        frequency: z.ZodDefault<z.ZodNumber>;
+        output: z.ZodDefault<z.ZodUnion<readonly [z.ZodLiteral<"output">, z.ZodLiteral<"sibilance">, z.ZodLiteral<"input">]>>;
+    }, z.core.$strict>;
+    "dynamic-equalizer": z.ZodObject<{
+        thresholdDb: z.ZodDefault<z.ZodNumber>;
+        maxReductionDb: z.ZodDefault<z.ZodNumber>;
+        amount: z.ZodDefault<z.ZodNumber>;
+        detectionFrequencyHz: z.ZodDefault<z.ZodNumber>;
+        detectionQ: z.ZodDefault<z.ZodNumber>;
+        targetFrequencyHz: z.ZodDefault<z.ZodNumber>;
+        targetQ: z.ZodDefault<z.ZodNumber>;
+        attackMs: z.ZodDefault<z.ZodNumber>;
+        releaseMs: z.ZodDefault<z.ZodNumber>;
+    }, z.core.$strict>;
+};

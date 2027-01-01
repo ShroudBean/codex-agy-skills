@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Record demos/录屏 in ChatCut, optionally narrated, with you operating the apps. A user recording their own screen uses ChatCut's recorder (the <record-screen/> button in ChatCut chat)."
+  }
+}

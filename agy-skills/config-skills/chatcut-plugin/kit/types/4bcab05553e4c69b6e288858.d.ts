@@ -1,0 +1,12 @@
+import type { BasePixelEffectItemModel } from "./3bde9eaf4be1bdbd8a0b511b";
+import type { TranscriptionStatus } from "./7f4b42b3a4741c9d53102b4c";
+import type { Status } from "./f7fb899fef59157bfa72fb3e";
+export declare const TIMELINE_FRAME_RATE = 30;
+export declare const STORED_PROJECT_MODEL_SCHEMA_VERSION = 80;
+export declare const MIN_PIXEL_ASPECT_RATIO = 0.25;
+export declare const MAX_PIXEL_ASPECT_RATIO = 4;
+export declare const PIXEL_BLENDING_MODES: readonly ["normal", "multiply", "screen", "overlay", "darken", "lighten", "color-dodge", "color-burn", "hard-light", "soft-light", "difference", "exclusion", "hue", "saturation", "color", "luminosity"];
+export type PixelBlendingMode = (typeof PIXEL_BLENDING_MODES)[number];
+export declare function isStatus(value: unknown): value is Status;
+export declare function isTranscriptionStatus(value: unknown): value is TranscriptionStatus;
+export declare function pixelEffectTargetItemId(effect: Pick<BasePixelEffectItemModel, "target"> | null | undefined): string | null;

@@ -1,0 +1,10 @@
+import { type AppLocale } from "./fc5627e0807f2e710ca0e7a3";
+export * from "./fc5627e0807f2e710ca0e7a3";
+export declare function parseAcceptLanguage(header: null | string | string[] | undefined): string[];
+export declare function resolveLocaleFromAcceptLanguage(header: null | string | string[] | undefined): AppLocale;
+export declare function stripLocalePrefix(pathname: string): string;
+export declare function getPathLocale(pathname: string): AppLocale;
+export declare function localizePath(pathname: string, locale: AppLocale): string;
+export declare function buildAlternatePaths(pathname: string): Record<AppLocale, string>;
+export declare function buildAlternatePathsForLocales(pathname: string, locales: readonly AppLocale[]): Partial<Record<AppLocale, string>>;
+export { formatCurrencyFromCents, formatLocaleDate, formatLocaleNumber, } from "./731ab9ef49d1be0aaa70ab66";

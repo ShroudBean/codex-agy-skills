@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Translated video dubbing (视频翻译/视频译制/多语言配音). With or without lip sync; review the script before generation. Subtitle-only translation uses edit_captions translate directly; new dialogue uses audio."
+  }
+}

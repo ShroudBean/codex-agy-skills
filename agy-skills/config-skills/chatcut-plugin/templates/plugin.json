@@ -1,0 +1,12 @@
+{
+  "id": "my.workspace",
+  "name": "My workspace",
+  "description": "A custom project workspace.",
+  "version": "1.0.0",
+  "engines": {
+    "chatcut-plugin": "^0.1.0"
+  },
+  "entries": {
+    "client": "index.js"
+  }
+}

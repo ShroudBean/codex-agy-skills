@@ -1,0 +1,32 @@
+{
+  "entries": {
+    "chatcut-app-promo-guide": "81a52ea3b037b11e2853c3a36a2bc77befe4f9199bc825f55457cdf678cd3c00",
+    "chatcut-audio": "3bd3fc48673086166440b0e1c8000b271b9ba4983c068b97be317df4e327199e",
+    "chatcut-audio-processing-gen": "99d6cef51789b1c47cfce82bc34c5eb08003b781076a0ffd9a1c65d0ce6c7ad7",
+    "chatcut-auto-screen-recorder": "92ec58305b0b6ff73fce2645fd810e6ce229e7195e2a4fc3cb99b26628e88ed0",
+    "chatcut-caption-template-impl": "3b92a95cebdcacae2f9d445d7622b1798fde920ab6b28c20b38dbc3a7538c29e",
+    "chatcut-color-grading": "86eea9ab97a489deaefac62921ee423fd821a5964b962d35d7f4135e40332ef7",
+    "chatcut-create-motion-graphics": "22d907f604ca3e4d8abf364ba5d26c113a43ee8db99b2a4a75a6603f891c128a",
+    "chatcut-create-pixel-processor": "1f1b50fcb8922df849e485d7d7b14c41331c0680f7a5a0c4c7c0f348e2afa5ae",
+    "chatcut-digital-human": "2fc4320bbb1446a0f57e1ba0d2ad06ff7996d24bc7d8e53d84850c6c12ef0a3c",
+    "chatcut-doctor": "5f85ce06c8d2805b480a46f1f7516e77401b93b642a28f950c8e072bb2e4327b",
+    "chatcut-image-gen": "1dc0f3c457cc78230e90ee8c1c0b55998d0c0ca155451b05e95cd2920bf87d6c",
+    "chatcut-lipsync": "15d2bc9b5b88aa44b8e2ea5e7ae8cd6d5ad4de459295e6581da5e1e30cd95dbe",
+    "chatcut-media-offer": "f538a4996425ee3469701bdbef026dabf1de8287a26314e38821d5f7f66dc5cb",
+    "chatcut-multicam-sync": "0dbac24ebc78ad4a38c7116c4b43798ebf99c52856299f6d58be2a036bf558d4",
+    "chatcut-plugin": "25dcd9b0a7005c29fed8209d6503f3fd3f2fb448ab55fcc602d9f6a16b0dc529",
+    "chatcut-product-help": "2a7dcd9bb8140f26718bfba67b5ac56e8735ef489ee51c34d9027b0a94548275",
+    "chatcut-replace-background": "903d8a097c76e786bd768e1003adb1c27dd6e846dfa0d76a0b74892100c3b762",
+    "chatcut-short-film-guide": "34b834281ae5206174b573a5f61211f75ae2aebd76564004563ed875fd5b32c1",
+    "chatcut-skill-creator": "d60adbc30defddf7454e077148ca37c0303bb086ea8c5aed1a6325ec26d19e45",
+    "chatcut-talking-head-guide": "a2b1fceb124ac333eee6ab49a7c6943a898efc92702d7b4ab2cf24072863ca14",
+    "chatcut-ugc-ad-guide": "0908dea98d78406debafda4d2de49cdda733a4d4100f24f0f3716f7cf8461986",
+    "chatcut-video-gen": "d0607762bf0451f3ee198d17808d409b5e2cb60bc2d3039a7acf2687e034a7ba",
+    "chatcut-video-translation": "70c9076e71d8118db4ac374b16d584409f776ace1e2ee2d2ceda60ee1f54f1b0",
+    "chatcut-viral-video-cloner": "6626501a116471ce392efd0e392f6524e936764529c1e330d078917b4a9617f4",
+    "chatcut-visual-analysis": "fec9da851889fa4fc7cbd58a2f08e350695a767a44cd86c710e83c1239f5b823",
+    "chatcut-web-browser": "013a15e0454dc948f3dd636d28627f842fbed28052c63bff3852751e5df03f1a",
+    "chatcut-widget-forms": "93275c367ed2b95109f067561c3d9996dbe870fd3ec13969a020d4b6f03d4179"
+  },
+  "version": 1
+}

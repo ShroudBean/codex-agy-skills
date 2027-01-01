@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Make UGC-style video ads for physical products (带货/电商广告/产品广告) from a product URL or photos in a ChatCut project. Software, app and website promos use app-promo-guide."
+  }
+}

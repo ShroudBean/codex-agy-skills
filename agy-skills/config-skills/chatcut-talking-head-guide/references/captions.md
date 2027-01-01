@@ -1,0 +1,15 @@
+## Captions for speech-led footage
+
+Use the caption-first workflow directly through `read_captions` → `edit_captions` for wording corrections, translation, Card grouping, emphasis, styling and layout, followed by real timeline verification. Keep source transcription unchanged for caption tweaks; explicit source-transcript or speaker repair is a separate task through `manage_transcript`, not a mandatory first pass.
+
+When adding captions as well as fixing them, check suspicious ASR tokens against actual speech, especially next to leading or trailing silence. If listening confirms a token is only breath, noise or silence, correct the affected Card with `set_card_text` without cutting audio or changing the source transcript. Keep genuinely spoken initials, interjections and short words; do not strip tokens by spelling, duration or confidence alone. If listening is unavailable or inconclusive, preserve the audio and report the unresolved caption check rather than claiming a verified match. If captions read back empty, check the clip's source-time range against the accepted transcript and keep picture and audio unchanged on caption-only requests when no words overlap.
+
+Choose the treatments the user requested. For their channel or usual style, check matching saved Caption Presets in `savedPresets`, `<assets>`, or the active Design Style's preferred caption preset first; apply with `templatePreset: "user:<id>"`. Otherwise start style changes from the published preset catalog returned by `edit_captions` action `template`, including relevant animated/Motion Graphic presets. For comparison, load `chatcut-widget-forms` and use the returned preview options; apply the selected identity to the intended track or Card, then fine-tune with caption tools. Simple additions and concrete tweaks need no mandatory chooser. Preserve natural speech phrasing and keep the subject readable.
+
+Apply shared appearance, template bindings and placement at track scope. Use Card style/layout overrides only for intentional local exceptions; a selected Card alone does not narrow a general subtitle request. Repeating a shared style or position on every Card prevents later track controls from reaching those inherited fields.
+
+When emphasis is requested, select passages that help viewers understand or remember the spoken meaning. Preserve negation, conditions, uncertainty, required units and both sides of a contrast. Avoid emphasizing every filler or repeated setup. Use `set_card_emphasis` (or `set_card_span_style` for direct inline word styling) to realize the treatment, then inspect actual Cards in the composed video.
+
+When emphasis was not requested, finish the user's task first; an optional follow-up may propose specific meaningful passages. Do not interrupt an explicitly requested end-to-end edit for that optional choice.
+
+For a requested custom animated treatment or reference recreation beyond the catalog, load `chatcut-caption-template-impl` and read its `references/mg-captions.en.md` completely before designing. Use its Desktop source/binding workflow, not an ordinary Motion Graphic overlay. Preserve the requested caption-only scope.

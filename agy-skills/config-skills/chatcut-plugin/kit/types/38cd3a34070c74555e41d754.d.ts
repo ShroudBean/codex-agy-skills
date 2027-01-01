@@ -1,0 +1,56 @@
+export declare const PIXVERSE_MODEL_ALIAS = "pixverse-v7";
+export declare const PIXVERSE_MODEL_LABEL = "PixVerse V7";
+export declare const PIXVERSE_RESOLUTIONS: readonly ["480p", "720p", "1080p", "2k"];
+export type PixVerseResolution = (typeof PIXVERSE_RESOLUTIONS)[number];
+export declare const PIXVERSE_ASPECT_RATIOS: readonly ["16:9", "9:16", "4:3", "3:4", "1:1", "2:3", "3:2", "21:9"];
+export type PixVerseAspectRatio = (typeof PIXVERSE_ASPECT_RATIOS)[number] | "auto";
+export declare const PIXVERSE_MIN_DURATION_SECONDS = 3;
+export declare const PIXVERSE_MAX_DURATION_SECONDS = 60;
+export declare const PIXVERSE_BETA_DURATION_SECONDS = 31;
+export declare const PIXVERSE_MAX_PROMPT_CHARACTERS = 20000;
+export declare const PIXVERSE_MAX_REFERENCE_IMAGES = 30;
+export declare const PIXVERSE_MAX_REFERENCE_VIDEOS = 5;
+export declare const PIXVERSE_MAX_REFERENCE_AUDIOS = 5;
+export declare const PIXVERSE_REFERENCE_LIMITS: {
+    images: number;
+    videos: number;
+    audios: number;
+};
+export declare const PIXVERSE_REFERENCE_MEDIA_MIN_DURATION_SECONDS = 3;
+export declare const PIXVERSE_REFERENCE_MEDIA_MAX_DURATION_SECONDS = 30;
+export declare const PIXVERSE_REFERENCE_MEDIA_MAX_TOTAL_DURATION_SECONDS = 30;
+export declare const PIXVERSE_MAX_IMAGE_BYTES: number;
+export declare const PIXVERSE_MAX_VIDEO_BYTES: number;
+export declare const PIXVERSE_MAX_AUDIO_BYTES: number;
+export declare const PIXVERSE_VIDEO_MAX_SIDE_PX = 1920;
+export declare const PIXVERSE_IMAGE_MAX_SIDE_PX = 4096;
+export declare const PIXVERSE_MEDIA_MAX_ASPECT = 4;
+export declare function isPixVerseModel(model: unknown): model is typeof PIXVERSE_MODEL_ALIAS;
+export declare function isPixVerseAudioOnly(audioCount: number, imageCount: number, videoCount: number): boolean;
+export declare function allowsEmptyPixVersePrompt(input: {
+    firstFrame?: string;
+    refAudios?: readonly string[];
+    refImages?: readonly string[];
+    refVideos?: readonly string[];
+}): boolean;
+export declare function invalidPixVerseDurations(seconds: readonly number[]): boolean;
+export declare const PIXVERSE_RATE_VERSION = "global-v7-20261218";
+export declare function getPixVerseResolution(resolution: unknown): PixVerseResolution;
+export declare function pixVerseBilledSeconds(outputSeconds: number, videoSeconds: readonly number[]): number;
+export declare function estimatePixVerseUsd(input: {
+    durationSeconds: number;
+    resolution?: string;
+    referenceVideoSeconds?: number;
+}): number;
+export declare function pixVerseReferenceName(kind: "image" | "audio" | "video", zeroBasedIndex: number): string;
+export declare function assertPixVerseInputs(input: {
+    duration: number;
+    taskMode?: string;
+    firstFrame?: string;
+    lastFrame?: string;
+    refImages?: readonly string[];
+    refVideos?: readonly string[];
+    refAudios?: readonly string[];
+    resolution?: string;
+    ratio?: string;
+}): void;

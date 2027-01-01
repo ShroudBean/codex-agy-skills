@@ -1,0 +1,13 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external",
+    "web"
+  ],
+  "descriptions": {
+    "builtin": "Image generation/edits (生成图片/改图/封面/海报/GIF 动图/SVG 矢量图). Models: GPT Image 2.6 Flare, GPT Image 2.6 Sunburst, GPT Image 2.5 Flare, GPT Image 2.5 Sunburst, GPT Image 2, Nano Banana Pro, Nano Banana 3, Nano Banana 2.1, Nano Banana 2, Seedream 5.5, Kling Image 4.0. Thumbnails, covers, posters, character sheets (角色设定/三视图), reference stills, GIF stickers, SVG logos/icons and project assets. Editable animation uses create-motion-graphics; video uses video-gen."
+  }
+}

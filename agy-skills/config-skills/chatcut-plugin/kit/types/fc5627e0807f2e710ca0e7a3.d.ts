@@ -1,0 +1,11 @@
+export declare const SUPPORTED_LOCALES: readonly ["en", "zh", "es", "ja", "zh-hant"];
+export type AppLocale = (typeof SUPPORTED_LOCALES)[number];
+export declare const DEFAULT_LOCALE: AppLocale;
+export declare const LOCALE_LABELS: Record<AppLocale, string>;
+export declare const LOCALE_SHORT_LABELS: Record<AppLocale, string>;
+export declare const LOCALE_HTML_TAGS: Record<AppLocale, string>;
+export declare const LOCALE_BCP47_TAGS: Record<AppLocale, string>;
+export declare const LOCALE_OG_TAGS: Record<AppLocale, string>;
+export declare function isSupportedLocale(value: string | null | undefined): value is AppLocale;
+export declare function normalizeLocale(value: string | null | undefined): AppLocale;
+export declare function resolvePreferredLocale(preferredLanguages: readonly string[] | null | undefined): AppLocale;

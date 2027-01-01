@@ -1,0 +1,18 @@
+import type { VideoAspectRatio, VideoReferenceMode } from "./2eae03fbbef8b743c74e05ee";
+export type { VideoAspectRatio, VideoReferenceMode };
+export declare const DEFAULT_VIDEO_GENERATION_MODEL = "seedance-2-5";
+export declare const VIDEO_ASPECT_RATIOS: readonly ["16:9", "4:3", "1:1", "3:4", "9:16", "21:9"];
+export declare const KLING_VIDEO_ASPECT_RATIOS: readonly ["16:9", "9:16", "1:1"];
+export declare const VIDEO_DURATIONS: readonly [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
+export declare const MINIMAX_H3_MAX_VIDEO_DURATIONS: readonly [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
+export declare const SEEDANCE2_FAST_VIDEO_DURATIONS: readonly [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
+export declare const SEEDANCE25_VIDEO_DURATIONS: readonly [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30];
+export declare const KLING_VIDEO_DURATIONS: readonly [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
+export declare const KLING4_VIDEO_ASPECT_RATIOS: readonly ["16:9", "9:16", "1:1", "21:9"];
+export declare const KLING4_VIDEO_DURATIONS: readonly [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30];
+export declare const KLING4_FLASH_VIDEO_DURATIONS: readonly [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20];
+export declare const KLING45_PREVIEW_VIDEO_DURATIONS: readonly number[];
+export declare const HAPPYWAN_VIDEO_DURATIONS: readonly number[];
+export declare const MAGI2_VIDEO_DURATIONS: readonly number[];
+export declare const OMNI_VIDEO_ASPECT_RATIOS: readonly ["16:9", "9:16"];
+export declare const OMNI_VIDEO_DURATIONS: readonly [3, 4, 5, 6, 7, 8, 9, 10];

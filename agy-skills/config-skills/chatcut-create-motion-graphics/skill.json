@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Create or edit ChatCut Motion Graphics (动画/字卡/动效/MG转视频): repair, place or bake; explore styles/references, overlays/full-frame and TTS/voiceover. Import finished animation; generated footage: video-gen."
+  }
+}

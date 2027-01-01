@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Analyze or summarize a video scene by scene from frames and its transcript, find visual changes and verify edits (视频拆解/镜头分析/画面对比) in a ChatCut project. Not for single-image analysis or unsupported claims about unseen frames."
+  }
+}

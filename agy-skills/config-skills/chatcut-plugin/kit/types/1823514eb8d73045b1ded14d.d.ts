@@ -1,0 +1,24 @@
+export declare const MAGI2_MODEL_ALIAS = "magi-2";
+export declare const MAGI2_MODEL_ID = "magi-2";
+export declare const MAGI2_MODEL_LABEL = "MAGI-2";
+export declare const MAGI2_RESOLUTIONS: readonly ["1080p"];
+export type Magi2Resolution = (typeof MAGI2_RESOLUTIONS)[number];
+export declare const MAGI2_ASPECT_RATIOS: readonly ["16:9", "9:16", "1:1", "4:3", "3:4", "21:9"];
+export type Magi2AspectRatio = (typeof MAGI2_ASPECT_RATIOS)[number];
+export declare const MAGI2_MIN_DURATION_SECONDS = 4;
+export declare const MAGI2_MAX_DURATION_SECONDS = 30;
+export declare const MAGI2_MAX_PROMPT_CHARACTERS = 15000;
+export declare const MAGI2_MAX_REFERENCE_IMAGES = 10;
+export declare const MAGI2_MAX_REFERENCE_VIDEOS = 5;
+export declare const MAGI2_MAX_REFERENCE_AUDIOS = 5;
+export declare const MAGI2_REFERENCE_MEDIA_MIN_DURATION_SECONDS = 2;
+export declare const MAGI2_REFERENCE_MEDIA_MAX_DURATION_SECONDS = 30;
+export declare const MAGI2_REFERENCE_MEDIA_MAX_TOTAL_DURATION_SECONDS = 30;
+export declare const MAGI2_USD_PER_SECOND = 0.08;
+export declare function isMagi2Model(model: unknown): boolean;
+export declare function getMagi2Resolution(resolution: unknown): Magi2Resolution;
+export declare function getMagi2ReferenceMediaDurationIssue(durationSeconds: number): "invalid" | "too_long" | "too_short" | null;
+export declare function estimateMagi2Usd(input: {
+    durationSeconds: number;
+    resolution?: string;
+}): number;

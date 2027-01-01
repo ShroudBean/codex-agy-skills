@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Talking-photo/presenter videos (数字人/数字分身/照片开口说话). Portrait, script or audio. Not static/3D avatars, video translation, TTS alone or lip-syncing footage."
+  }
+}

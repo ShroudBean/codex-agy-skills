@@ -1,0 +1,63 @@
+import { z } from "./f1c0b9a9a4be52a509cb83f2";
+export declare const colorWarperSchema: z.ZodObject<{
+    mode: z.ZodEnum<{
+        grid: "grid";
+        chroma: "chroma";
+    }>;
+    hueSat: z.ZodOptional<z.ZodObject<{
+        columns: z.ZodNumber;
+        rows: z.ZodNumber;
+        points: z.ZodArray<z.ZodObject<{
+            index: z.ZodNumber;
+            x: z.ZodNumber;
+            y: z.ZodNumber;
+            pinned: z.ZodBoolean;
+        }, z.core.$strip>>;
+    }, z.core.$strip>>;
+    chromaLuma1: z.ZodOptional<z.ZodObject<{
+        columns: z.ZodNumber;
+        rows: z.ZodNumber;
+        points: z.ZodArray<z.ZodObject<{
+            index: z.ZodNumber;
+            x: z.ZodNumber;
+            y: z.ZodNumber;
+            pinned: z.ZodBoolean;
+        }, z.core.$strip>>;
+    }, z.core.$strip>>;
+    chromaLuma2: z.ZodOptional<z.ZodObject<{
+        columns: z.ZodNumber;
+        rows: z.ZodNumber;
+        points: z.ZodArray<z.ZodObject<{
+            index: z.ZodNumber;
+            x: z.ZodNumber;
+            y: z.ZodNumber;
+            pinned: z.ZodBoolean;
+        }, z.core.$strip>>;
+    }, z.core.$strip>>;
+    axisAngle: z.ZodOptional<z.ZodNumber>;
+    strokes: z.ZodOptional<z.ZodArray<z.ZodObject<{
+        mode: z.ZodEnum<{
+            normal: "normal";
+            point: "point";
+        }>;
+        from: z.ZodObject<{
+            x: z.ZodNumber;
+            y: z.ZodNumber;
+        }, z.core.$strip>;
+        to: z.ZodObject<{
+            x: z.ZodNumber;
+            y: z.ZodNumber;
+        }, z.core.$strip>;
+        chromaRange: z.ZodNumber;
+        exposure: z.ZodNumber;
+    }, z.core.$strip>>>;
+    pins: z.ZodOptional<z.ZodArray<z.ZodObject<{
+        x: z.ZodNumber;
+        y: z.ZodNumber;
+        chromaRange: z.ZodNumber;
+    }, z.core.$strip>>>;
+    tonalLow: z.ZodOptional<z.ZodNumber>;
+    tonalHigh: z.ZodOptional<z.ZodNumber>;
+    tonalPivot: z.ZodOptional<z.ZodNumber>;
+}, z.core.$strip>;
+export type ColorWarper = z.infer<typeof colorWarperSchema>;

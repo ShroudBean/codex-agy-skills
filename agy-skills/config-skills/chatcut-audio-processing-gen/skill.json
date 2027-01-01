@@ -1,0 +1,12 @@
+{
+  "surfaces": [
+    "builtin",
+    "codex-acp",
+    "claude-acp",
+    "codex-external",
+    "external"
+  ],
+  "descriptions": {
+    "builtin": "Create custom audio effects and transitions (音效处理/均衡器/混响/交叉淡化) as reusable source in a ChatCut project: EQ, filters, saturation, delay and reverb. Speech cleanup and generated audio or music use the audio skill."
+  }
+}
